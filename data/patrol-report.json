@@ -1,8 +1,11 @@
 {
- "date": "2026-11-23",
+ "date": "2026-11-30",
  "problems": [
   "vuejs/vue: last push 2024-10-10 (>24 months, likely dormant)"
  ],
- "newGraduates": [],
+ "newGraduates": [
+  "Anuken/Mindustry: 30019",
+  "micro-editor/micro: 30025"
+ ],
  "fetched": 200
 }
